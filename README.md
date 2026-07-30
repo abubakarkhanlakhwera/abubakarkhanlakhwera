@@ -4,6 +4,18 @@ AI Engineer and Full-Stack Developer building practical agentic AI, automation, 
 
 I am a BSCS student from Pakistan focused on turning real workflows into useful software: AI agents, LLM-powered tools, dashboards, billing systems, web apps, and mobile apps. My long-term goal is to build high-impact AI products and grow into a global AI startup founder.
 
+## Shipped In Production
+
+Between January 2024 and January 2025 I built and deployed **5+ production systems for local government departments** — a point-of-sale platform, a housing-society management system, and a supply-chain tracker — serving **50+ daily active users**. I owned every layer: requirements, database design, backend, frontend, deployment, and support.
+
+The work I am proudest of from that year:
+
+- **Migrated 3 legacy systems** onto a modern Python/Supabase (PostgreSQL) stack, improving reliability and cutting maintenance overhead.
+- **Integrated the OpenAI API into production reporting**, replacing summaries staff were re-typing by hand every week. Prompt iteration here was about accuracy and reliability, not novelty — the output went into real departmental reporting.
+- Replaced paper registers with software for offices that had never used any.
+
+These were client deliveries, so **the code is private**. Write-ups and screenshots live on **[abees.me](https://abees.me)**. The repositories below are the public side of my work.
+
 ## What I Build
 
 - Agentic AI systems, LLM workflows, RAG experiments, and AI automation tools
@@ -17,10 +29,13 @@ I am a BSCS student from Pakistan focused on turning real workflows into useful 
 | --- | --- | --- |
 | [city_water_works_app](https://github.com/abubakarkhanlakhwera/city_water_works_app) | Flutter utility app | Water-service billing and record workflows for real local operations. |
 | [WSBills](https://github.com/abubakarkhanlakhwera/WSBills) | Flutter billing app | Practical billing, payment, and customer-record direction for water supply teams. |
+| [pos-webapp](https://github.com/abubakarkhanlakhwera/pos-webapp) | React POS app | Point-of-sale workflows — the public counterpart to the POS system I shipped to production. |
 | [Robusto](https://github.com/abubakarkhanlakhwera/Robusto) | Next.js product app | Todoist-inspired task manager showing product UI, state, and workflow design. |
 | [haresh-frontend](https://github.com/abubakarkhanlakhwera/haresh-frontend) | Next.js frontend | Frontend for an AI-assisted product experience. |
 | [haresh-backend](https://github.com/abubakarkhanlakhwera/haresh-backend) | Python/FastAPI backend | AI/image-analysis API service with deployment-oriented backend structure. |
 | [langchain_chains](https://github.com/abubakarkhanlakhwera/langchain_chains) | AI engineering lab | LangChain examples for prompts, messages, parsers, and structured LLM workflows. |
+| [Langchain_RAG](https://github.com/abubakarkhanlakhwera/Langchain_RAG) | AI engineering lab | Retrieval-augmented generation — loaders, embeddings, chunking, retrieval. |
+| [langgraph](https://github.com/abubakarkhanlakhwera/langgraph) | AI engineering lab | LangGraph experiments in agentic workflows. |
 
 ## AI And Engineering Focus
 
@@ -38,7 +53,7 @@ Workflow:      Git, GitHub, CI/CD fundamentals, documentation, product iteration
 - Building stronger AI products with agents, retrieval, structured outputs, and workflow automation
 - Turning local business workflows into reliable SaaS-style tools
 - Improving public repositories with professional documentation, tests, CI, and deployment notes
-- Learning in public while gradually curating this profile into a focused engineering portfolio
+- Learning in public. A good share of the repositories here are coursework and framework practice, including work from the PIAIC Cloud Native and Generative AI program. I keep them public on purpose — they are how I got here.
 
 ## Portfolio Narrative
 
