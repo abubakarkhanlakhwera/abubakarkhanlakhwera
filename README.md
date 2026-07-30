@@ -62,6 +62,6 @@ My strongest work is at the intersection of AI and practical operations: softwar
 ## Connect
 
 - Portfolio: [abees.me](https://abees.me)
-- LinkedIn: [Muhammad AbuBakar Siddique](https://www.linkedin.com/in/abubakarkhanlakhwera/)
+- LinkedIn: [Muhammad Abubakar Siddique](https://www.linkedin.com/in/abubakar-khan-lakhwera/)
 - Blog: [abubakarkhanlakhwera.hashnode.dev](https://abubakarkhanlakhwera.hashnode.dev/)
 - Stack Overflow: [Abubakar Khan Lakhwera](https://stackoverflow.com/users/27037284/abubakar-khan-lakhwera)
