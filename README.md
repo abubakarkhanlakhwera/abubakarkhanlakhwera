@@ -40,7 +40,13 @@ These were client deliveries, so **the code is private**. Write-ups and screensh
 ## AI And Engineering Focus
 
 ```text
-AI/LLM:        LangChain, LangGraph, OpenAI, Gemini, Ollama, RAG, AI agents
+AI/LLM:        LangChain, LangGraph, OpenAI, Gemini, Ollama, RAG, AI agents,
+               tool-calling, multi-provider LLM streaming, prompt engineering
+AI reliability: least-privilege agent permissions, human-in-the-loop approval,
+               audit trails, fallbacks and safe-stop, versioning/rollback,
+               decision-path evaluation, per-request cost tracking
+Domains:       Healthcare AI, government/civic operations, billing systems,
+               meeting and productivity AI
 Frontend:      React, Next.js, TypeScript, JavaScript, Tailwind CSS
 Backend:       Python, FastAPI, Flask, Node.js, REST APIs
 Mobile:        Flutter, Dart, React Native, Expo
